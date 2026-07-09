@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+figs/
+# large / private artifacts — never ship raw EHR data
+data/
+*.pt
+*_records*.pkl
+*_cache.pkl

@@ -1,0 +1,10 @@
+# CoCal dependencies. Python 3.10; developed with CUDA 12.1 (torch 2.5.1+cu121).
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.2
+pandas>=1.5
+torch>=2.0
+matplotlib>=3.6
+dill>=0.3.6
+# Optional — only to REGENERATE the PromptEHR candidate pool (separate env; see MODELS.md):
+#   promptehr
