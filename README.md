@@ -1,5 +1,7 @@
 # CoCal: Coherence Calibration for Synthetic Multimodal EHR
 
+![CoCal pipeline](assets/cocal_pipeline.png)
+
 Reference implementation. CoCal is a **generator-agnostic, gradient-free, post-hoc cohort
 calibration** method for synthetic EHR: it trains an endogenous, instance-level
 cross-modal *coherence critic* (real vs. modality-swapped-real, no external knowledge
